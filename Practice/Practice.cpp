@@ -7,6 +7,7 @@ int main()
 {
    cout << "Hello World!\n";
     cout << "This is a fetch test";
+   cout << "This is a pull test";
 }
 
 // Run program: Ctrl + F5 or Debug > Start Without Debugging menu
